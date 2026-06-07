@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="shortcut icon" href="" type="image/x-icon" />
+    <link rel="stylesheet" href="/css/details.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/izitoast/dist/css/iziToast.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- (fontawesome link) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- (end fontawesome link) -->
+
+
+</head>
+
+<body>
+
+
+
+
+
+    <header class="header">
+        <div class="container">
+
+            <div class="logo">
+                <a href="/index.html">
+                    <h1 class="header-logo">SHOP.CO</h1>
+                </a>
+            </div>
+
+            <div class="options">
+
+                <select class="header-option" name="" id="">
+                    <option value="">Shop</option>
+                    <option value="">b</option>
+                    <option value="">c</option>
+                </select>
+
+                <a class="header-link" href="">On sale</a>
+                <a class="header-link" href="">New Arrivals</a>
+                <a class="header-link" href="">Brands</a>
+
+
+            </div>
+
+            <div class="search">
+                <input type="text" placeholder="Search for products...">
+            </div>
+
+            <div class="accaunt">
+                <a href="/pages/cart.html">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a>
+
+                <i class="fa-regular fa-circle-user"></i>
+            </div>
+        </div>
+    </header>
+
+
+
+    <main>
+
+
+        <section class="details">
+
+            <div class="container details-wr">
+
+
+            </div>
+
+        </section>
+
+
+
+        <section class="details-info">
+            <div class="container">
+                <div class="details-info__wrapper">
+                    <div class="btns">
+                        <button data-id="detail" class="tab">Product Details</button>
+                        <button data-id="rating" class="tab active">Rating & Reviews</button>
+                        <button data-id="faqs" class="tab">FAQs</button>
+                    </div>
+
+
+                    <div id="detail" class="content-tab">
+                        <p class="detail">DETAILS</p>
+                    </div>
+                    <div id="rating" class="content-tab active">
+
+                        <div class="rating-start">
+                            <div class="views">
+                                <p class="allv">All views </p>
+                                <span class="num-view"></span>
+                            </div>
+                            <div class="rating-btns">
+                                <button class="settings"><i class="fa-solid fa-sliders"></i></button>
+                                <div class="comment-select">
+                                    <select class="select-time" name="" id="">
+                                        <option value="">Latest</option>
+                                        <option value="">b</option>
+                                        <option value="">c</option>
+                                    </select>
+                                </div>
+                                <button class="write-rew add-comment">Write a Review</button>
+
+
+                                <form class="add-comment__modal">
+                                    <div class="modal-wrapper">
+                                        <span class="comment-close">
+                                            <i class="fa-solid fa-x"></i>
+                                        </span>
+
+                                        <div class="rat">
+                                            <i class="fa-solid fa-envelope"></i>
+                                            <input class="user-comment" type="text" placeholder="add comment">
+                                        </div>
+                                        <div class="rat">
+                                            <i class="fa-solid fa-star"></i>
+                                            <input type="number" class="user-rate" maxlength="5"
+                                                placeholder="rating 1-5" minlength="1">
+                                        </div>
+                                        <button type="submit">Post Review</button>
+                                    </div>
+                                </form>
+
+                            </div>
+                        </div>
+                        <section class="comments">
+                            <div class="container">
+                                <div class="comments_wrapper">
+
+
+
+
+
+
+
+                                    <ul class="comment-list ">
+
+                                    </ul>
+                                    <button class="comment-all">Load More Reviews</button>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+
+                    <div id="faqs" class="content-tab">
+                        <p class="faqs">FAQS</p>
+                    </div>
+                </div>
+
+
+
+
+
+            </div>
+        </section>
+
+
+
+
+
+
+
+        <section class="products top-selling">
+            <div class="container">
+                <h2 class="pr-title">You might also like</h2>
+
+                <div class="grid top-cards new-cards">
+
+                </div>
+
+            </div>
+        </section>
+
+
+
+
+
+
+
+        <section class="newslatter">
+
+            <div class="container">
+
+                <div class="new-con">
+                    <div class="new-left">
+                        <h1>STAY UPTO DATE ABOUT <br> OUR LATEST OFFERS</h1>
+
+                    </div>
+                    <form class="new-right form">
+                        <div class="inputs">
+                            <div class="input-r">
+                                <input placeholder="Enter your name" type="text" class="name">
+
+                                <input placeholder="Enter your phone number" type="number" class="number">
+                            </div>
+
+                            <textarea class="textarea" name="" id="" placeholder="your comment"></textarea>
+
+                        </div>
+                        <button type="submit" class="subscribe">
+                            Subscribe to Newsletter
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <footer class="footer">
+        <div class="container footer-top">
+
+            <div class="footer-left">
+                <h2>SHOP.CO</h2>
+                <p>
+                    We have clothes that suits your style<br>
+                    and which you’re proud to wear.<br>
+                    From women to men.
+                </p>
+
+                <div class="socials">
+                    <div class="i">
+                        <i class="fa-brands fa-twitter"></i>
+
+                    </div>
+                    <div class="i">
+                        <i class="fa-brands fa-facebook-f"></i>
+
+                    </div>
+                    <div class="i">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                    <div class="i">
+                        <i class="fa-brands fa-github"></i>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <div>
+                    <h4>COMPANY</h4>
+                    <p>About</p>
+                    <p>Features</p>
+                    <p>Works</p>
+                    <p>Career</p>
+                </div>
+
+                <div>
+                    <h4>HELP</h4>
+                    <p>Customer Support</p>
+                    <p>Delivery Details</p>
+                    <p>Terms & Conditions</p>
+                    <p>Privacy Policy</p>
+                </div>
+
+                <div>
+                    <h4>FAQ</h4>
+                    <p>Account</p>
+                    <p>Manage Deliveries</p>
+                    <p>Orders</p>
+                    <p>Payments</p>
+                </div>
+
+                <div>
+                    <h4>RESOURCES</h4>
+                    <p>Free eBooks</p>
+                    <p>Development Tutorial</p>
+                    <p>How to - Blog</p>
+                    <p>Youtube Playlist</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom container">
+            <p>Shop.co © 2000-2023, All Rights Reserved</p>
+
+            <div class="payments">
+                <img src="https://img.icons8.com/color/48/visa.png" />
+                <img src="https://img.icons8.com/color/48/mastercard.png" />
+                <img src="https://img.icons8.com/color/48/paypal.png" />
+                <img src="https://img.icons8.com/color/48/apple-pay.png" />
+                <img src="https://img.icons8.com/color/48/google-pay.png" />
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/izitoast/dist/js/iziToast.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+
+    <script src="/js/details.js"></script>
+</body>
+
+</html>

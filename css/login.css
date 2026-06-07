@@ -1,0 +1,77 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 1000;
+  font-size: 60px;
+  line-height: 100%;
+  text-align: center;
+  text-transform: uppercase;
+
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 500px;
+  padding: 32px;
+  background: #ffffff;
+  border-radius: 18px;
+  gap: 20px;
+
+}
+
+.form input {
+
+  width: 100%;
+  padding: 16px 16px;
+  border: 1px solid #00000040;
+  border-radius: 12px;
+  font-size: 16px;
+  color: #111827;
+  background: #ffffff;
+}
+
+
+.role-input {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+}
+
+.role-input p {
+  font-family: "Poppins", sans-serif;
+
+  margin-left: 10px;
+  font-size: 14px;
+}
+
+.form button {
+  margin-top: 20px;
+  width: 310px;
+  padding: 13px 16px;
+  border: none;
+  background: #000000;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 12px;
+}
